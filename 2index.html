@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Velvet Academy | ACADEMIC CLUBS</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+        <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.3.1/dist/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <py-script src="main.py"></py-script>
+    <!-- NAVBAR -->
+    <nav class="navbar">  
+        <h1>Velvet Academy</h1>
+        <ul>
+            <li><a href="index.html">HOMEPAGE</a></li>
+            <li><a href="1index.html">GWA CALCULATOR</a></li>
+            <li><a href="2index.html">SCHOOL CLUBS</a></li>
+        </ul>
+    </nav>
+
+    <!-- CLUB INFO CARDS -->
+    <section class="about">
+        <h2>Clubs & Organizations</h2>
+        <p>Our School offers a variety of clubs and organizations for students to discover themselves and learn something new in their fields of passion</p>
+
+        <div class="card">
+            <h3>Dead Poets Society</h3>
+            <p>Sharpen your logic, critical thinking, and public speaking.</p>
+        </div>
+
+        <div class="card">
+            <h3>Multi Media Art Club</h3>
+            <p>Explore different mediums of art including painting, languages, sketching, and digital art.</p>
+        </div>
+
+        <div class="card">
+            <h3>Music Ensemble</h3>
+            <p>Join the choir or instrumental band.</p>
+        </div>
+    </section>
+
+
+<!--Additional Information about clubs through buttons-->
+     <div class="container">
+        <h4>Intrested? Find out more about our clubs.</h4>
+        <hr>
+        <br>
+        <h6>Select a Club:</h6>
+        <div class="row">
+            <div class="col">
+                <button id="btn1" class="btn btn-success btn-block" py-click="club1">Dead Poets Society</button>
+            </div>
+            <div class="col">
+                <button id="btn2" class="btn btn-success btn-block" py-click="club2">Multi Media Arts Club</button>
+            </div>
+            <div class="col">
+                <button id="btn2" class="btn btn-success btn-block" py-click="club3">Music Ensemble</button>
+            </div>
+        </div>
+        <br>
+        <h6>Information:</h6>
+            <div class="row">
+                <div class="col-sm-2 container" id="info">
+                </div>
+                <div class="col-sm-10 container" id="output">
+                </div>
+            </div>
+    </div>
+
+   
+    <py-script src="clubs.py"></py-script>
+
+
+    <footer>
+        <p>2025 Velvet Academia | Miguel Joaquin Saavedra Sanchez | ICT A.Y. 25-26 | 2nd Quarter Project</p>
+    </footer>
+
+</body>
+</html>
